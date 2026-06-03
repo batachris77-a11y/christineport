@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: Arial, sans-serif; }
+    body { background: #fff; color: #000; }
+    header { background: #000; color: #fff; padding: 20px 10%; display: flex; justify-content: space-between; align-items: center; }
+    header h1 { font-size: 28px; }
+    nav a { color: #fff; text-decoration: none; margin-left: 20px; font-weight: bold; }
+    .hero { height: 90vh; background: linear-gradient(rgba(0,0,0,.55), rgba(0,0,0,.55)), url('https://images.unsplash.com/photo-1498050108023-c5249f4df085'); background-size: cover; background-position: center; display: flex; justify-content: center; align-items: center; text-align: center; color: #fff; }
+    .hero-content { display: flex; flex-direction: column; align-items: center; gap: 16px; }
+    .hero-photo { width: 160px; height: 160px; border-radius: 50%; border: 4px solid #fff; object-fit: cover; box-shadow: 0 8px 24px rgba(0,0,0,.25); }
+    .hero-content h2 { font-size: 55px; margin-bottom: 10px; }
+    .hero-content p { font-size: 22px; margin-bottom: 20px; }
+    .btn { display: inline-block; padding: 12px 25px; background: #000; color: #fff; text-decoration: none; border-radius: 5px; border: 1px solid #000; }
+    section { padding: 70px 10%; }
+    .section-title { text-align: center; margin-bottom: 40px; font-size: 35px; color: #000; }
+    .about { text-align: center; }
+    .skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 20px; }
+    .skill { background: #fff; color: #000; padding: 20px; text-align: center; border-radius: 10px; border: 1px solid #000; box-shadow: 0 0 10px rgba(0,0,0,.1); }
+    .projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+    .project { background: #fff; color: #000; border-radius: 10px; overflow: hidden; border: 1px solid #000; box-shadow: 0 0 10px rgba(0,0,0,.1); }
+    .project img { width: 100%; height: 200px; object-fit: cover; }
+    .project-content { padding: 20px; }
+    .contact { text-align: center; background: #000; color: #fff; }
+    .contact p { text-align: center; }
+    footer { text-align: center; background: #000; color: #fff; padding: 20px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Christine</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <img class="hero-photo" src="650872372_1623900822181923_1894540225710304698_n.jpg" alt="My photo">
+      <h2>Hello, I'm Christine</h2>
+      <p>Student at [sos] | Web Developer &amp; UI Designer</p>
+      <a href="#projects" class="btn">View My Work</a>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2 class="section-title">About Me</h2>
+    <div class="about">
+      <p>I am a student at [sos] and a passionate web developer who enjoys creating beautiful and responsive websites using HTML, CSS, JavaScript, Vue.js, and modern technologies.</p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2 class="section-title">My Skills</h2>
+    <div class="skills">
+      <div class="skill">HTML5</div>
+      <div class="skill">CSS3</div>
+      <div class="skill">JavaScript</div>
+      <div class="skill">Vue.js</div>
+      <div class="skill">Tailwind CSS</div>
+      <div class="skill">Git &amp; GitHub</div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2 class="section-title">Projects</h2>
+    <div class="projects">
+      <div class="project">
+        <div class="project-content">
+          <h3>Tourism Website</h3>
+          <p>Tourism platform showcasing destinations and culture.</p>
+        </div>
+      </div>
+      <div class="project">
+        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3" alt="Project">
+        <div class="project-content">
+          <h3>Portfolio Website</h3>
+          <p>Modern personal portfolio website.</p>
+        </div>
+      </div>
+      <div class="project">
+        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3" alt="Project">
+        <div class="project-content">
+          <h3>School Management System</h3>
+          <p>Web application for managing students and records.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2 class="section-title" style="color:white;">Contact Me</h2>
+    <p>School: [sos]</p>
+    <p>Email: batachris@gmail.com</p>
+    <p>Instagram: <a href="https://www.instagram.com/batamuriza" target="_blank" style="color: #fff; text-decoration: underline;">@batamuriza</a></p>
+    <p>Login / More info: If you need more information or AI assistance, please contact me through the details above.</p>
+    <br>
+    <p>Phone: +250 76048805</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Christine. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
